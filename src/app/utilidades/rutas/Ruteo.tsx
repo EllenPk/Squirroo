@@ -3,7 +3,7 @@ import { Route, Routes } from "react-router-dom";
 import { Acerca } from "../../componentes/Otros/Acerca";
 import { MenuCrear } from "../../componentes/Menu/MenuCrear";
 import { MenuAdmin } from "../../componentes/Menu/MenuAdmin";
-import { Inicio } from "../../componentes/Contenedor/Inicio";
+import { Inicio } from "../../componentes/contenedor/Inicio";
 import { MenuActualizar } from "../../componentes/Menu/MenuActualizar";
 
 
